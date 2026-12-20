@@ -6,6 +6,14 @@ Ogmakore is a local-first AI app for Mac. The idea is to keep everyday chat simp
 
 [Ogmakore website](https://ogmakore.com/) · [Architecture](ARCHITECTURE.md) · [Validation](VALIDATION.md) · [Changelog](CHANGELOG.md)
 
+## Product demos
+
+[![Ogmakore Mac product preview: a question about a PDF and an answer](ogmakore-mac-preview.webp)](https://ogmakore.com/mac)
+
+**[Watch the Mac demo](https://ogmakore.com/mac)** · [See the iPhone preview](https://ogmakore.com/mobile#iphone-film)
+
+These are product previews, not recordings of the 3.4.1 release qualification. For test evidence, see [Validation](VALIDATION.md).
+
 ## Why I’m building it
 
 I wanted a Mac app that could work with local models without making me pick a model for every question, and that treated research and documents as work I could inspect and revise, not just another chat response. I also wanted to see how far I could take that experience on an older Intel Mac, not only on Apple silicon.
